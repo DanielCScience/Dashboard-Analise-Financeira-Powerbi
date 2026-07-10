@@ -1,6 +1,7 @@
 # Corporate Finance Analytics 📊💰
 
-*(Insira aqui a imagem do seu Dashboard de Análise Financeira)*
+<img src="Captura de tela 2026-07-10 172737.png" width="100%">
+
 
 ## Contexto e Solução de Negócio
 O acompanhamento preciso do fluxo de caixa e da rentabilidade é o pilar de qualquer instituição sólida. Este projeto foi desenvolvido para atuar como uma ferramenta de controle financeiro corporativo, permitindo à diretoria monitorar a saúde financeira da empresa através da consolidação de Receitas, Despesas e Margens de Lucro.
